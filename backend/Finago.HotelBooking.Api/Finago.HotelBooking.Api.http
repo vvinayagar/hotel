@@ -1,0 +1,15 @@
+@Finago.HotelBooking.Api_HostAddress = http://localhost:5265
+
+GET {{Finago.HotelBooking.Api_HostAddress}}/api/rooms/categories
+Accept: application/json
+
+###
+POST {{Finago.HotelBooking.Api_HostAddress}}/api/staff/login
+Content-Type: application/json
+
+{
+  "username": "staff",
+  "password": "staff123"
+}
+
+###

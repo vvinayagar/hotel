@@ -1,0 +1,31 @@
+﻿namespace Finago.HotelBooking.Api.Dtos;
+
+public sealed record BookingDetailsDto(
+    int BookingId,
+    string Status,
+    DateOnly CheckInDate,
+    DateOnly CheckOutDate,
+    int Nights,
+    int Guests,
+    decimal TotalAmount,
+    decimal LoyaltyPointsRedeemed,
+    decimal LoyaltyPointsEarned,
+    string PaymentStatus,
+    decimal AmountPaid,
+    string? PaymentReference,
+    DateTime? PaymentUpdatedAtUtc,
+    string Source,
+    DateTime CreatedAtUtc,
+    DateTime? CancelledAtUtc,
+    int RoomId,
+    string RoomNumber,
+    string RoomCategory,
+    int CustomerId,
+    string CustomerName,
+    string CustomerEmail,
+    string CustomerPhone,
+    string CustomerIdentificationNo,
+    bool IsLoyaltyMember,
+    decimal LoyaltyPoints,
+    string? Notes
+);

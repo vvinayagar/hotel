@@ -1,0 +1,26 @@
+:root {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: linear-gradient(180deg, #f6f8fb 0%, #eef3f9 60%, #ffffff 100%);
+}
+
+.page-title {
+  font-weight: 700;
+  color: #163354;
+}
+
+.surface-card {
+  border: 0;
+  border-radius: 0.9rem;
+  box-shadow: 0 0.75rem 1.5rem rgba(18, 44, 80, 0.08);
+}
+
+.stat-card {
+  border: 0;
+  border-radius: 0.8rem;
+  box-shadow: 0 0.5rem 1rem rgba(18, 44, 80, 0.08);
+}
