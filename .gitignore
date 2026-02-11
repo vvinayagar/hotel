@@ -7,6 +7,4 @@ backend/Finago.HotelBooking.Api/hotel-booking.db
 backend/Finago.HotelBooking.Api/hotel-booking.db-shm
 backend/Finago.HotelBooking.Api/hotel-booking.db-wal
 case.txt
-backend/build-check/auth-update/appsettings.Development.json
-backend/build-check/auth-update/Finago.HotelBooking.Api.pdb
-backend/build-check/auth-update/Microsoft.Extensions.Logging.Abstractions.dll
+backend/build-check/
